@@ -1,0 +1,1 @@
+# geometri-ogrenme-temelli-ayt-soru-bankasi-ephesus
